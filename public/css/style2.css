@@ -1,0 +1,234 @@
+/* Layout General */
+.edit-container {
+    background: #f8fafc;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.back-nav-inline {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.back-nav-inline a {
+    color: #1e1b4b;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.back-nav-inline h2 { 
+    color: #1e1b4b; 
+    margin: 0;
+}
+
+/* Grid System */
+.form-grid {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 40px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+}
+
+.form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Input Styling */
+.input-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    color: #64748b;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-icon i {
+    position: absolute;
+    left: 15px;
+    color: #6366f1;
+    width: 16px;
+    text-align: center;
+}
+
+/* --- PERBAIKAN INPUT STYLING --- */
+
+.input-with-icon input, 
+.input-with-icon textarea, 
+.input-group select {
+    width: 100%;
+    padding: 12px 15px 12px 45px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #fcfcfc;
+    font-size: 14px;
+    outline: none;
+    /* Tambahkan transition agar efek hover halus */
+    transition: all 0.2s ease-in-out; 
+}
+
+/* 1. Efek Hover: Berubah saat mouse lewat di atas kolom */
+.input-with-icon input:hover, 
+.input-with-icon textarea:hover, 
+.input-group select:hover {
+    border-color: #cbd5e1; /* Warna border sedikit lebih tegas */
+    background: #ffffff;   /* Putih bersih saat di-hover */
+}
+
+/* 2. Efek Focus: Berubah saat kolom diklik/aktif */
+.input-with-icon input:focus, 
+.input-with-icon textarea:focus,
+.input-group select:focus {
+    border-color: #6366f1;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1); /* Glow biru halus */
+}
+
+/* 3. Perbaikan transisi icon saat input aktif */
+.input-with-icon input:focus + i, 
+.input-with-icon textarea:focus + i {
+    color: #4f46e5; /* Icon berubah warna sedikit lebih gelap saat fokus */
+}
+
+/* Tambahkan ini untuk textarea agar padding-nya pas jika ada icon */
+.input-with-icon textarea {
+    padding-top: 12px;
+    resize: vertical; /* User hanya bisa tarik ke bawah, bukan ke samping */
+}
+
+/* Select khusus karena tidak pakai icon pembungkus di HTML Anda */
+.input-group select {
+    padding-left: 15px; /* Select tidak pakai icon di kiri agar rapi */
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 15px;
+}
+
+.align-top i {
+    top: 15px;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Cover & Preview */
+.cover-upload-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.preview-card {
+    width: 100%;
+    height: 380px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #cbd5e1;
+    position: relative;
+}
+
+.preview-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.upload-placeholder {
+    text-align: center;
+    color: #64748b;
+}
+
+.upload-placeholder i {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.file-input {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* Buttons */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+
+/* Tombol Batal (Secondary) */
+.btn-secondary {
+    background: #e2e8f0;
+    color: #475569;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease; /* Efek transisi halus */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-secondary:hover {
+    background: #cbd5e1; /* Warna sedikit lebih gelap */
+    color: #1e293b;
+    transform: translateY(-2px); /* Efek melayang sedikit */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary:active {
+    transform: translateY(0); /* Efek ditekan */
+}
+
+/* Tombol Simpan (Primary/Dark Blue) */
+.btn-primary, .btn-dark-blue {
+    background: #1e1b4b;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+    transition: all 0.3s ease; /* Efek transisi halus */
+}
+
+.btn-primary:hover, .btn-dark-blue:hover {
+    background: #312e81 !important; /* Warna indigo yang lebih terang sedikit */
+    transform: translateY(-2px); /* Efek melayang */
+    box-shadow: 0 10px 15px -3px rgba(30, 27, 75, 0.3); /* Bayangan biru */
+}
+
+.btn-primary:active, .btn-dark-blue:active {
+    transform: translateY(0); /* Efek ditekan */
+}

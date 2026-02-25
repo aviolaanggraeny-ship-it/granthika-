@@ -1,0 +1,32 @@
+/* Styles for admin koleksi kategori page */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body { font-family: 'Poppins', sans-serif; }
+.kategori-container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.back-link { display: inline-flex; align-items: center; gap: 8px; color: #1E2261; text-decoration: none; font-weight: 600; font-size: 14px; margin-bottom: 20px; }
+.welcome-section h1 { margin: 0 0 6px 0; }
+.welcome-section p { margin: 0; color: #6b7280; }
+
+.kategori-action-card {
+    background: white; padding: 20px; border-radius: 16px; margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+
+.kategori-action-card .search-input { flex: 1; max-width: 420px; padding: 10px 15px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 13px; }
+.kategori-action-card .btn-add { padding: 10px 20px; background: #1E2261; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+
+.kategori-table-container { background: white; border-radius: 16px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); overflow: hidden; }
+.kategori-table { width: 100%; border-collapse: collapse; }
+.kategori-table thead th { background: linear-gradient(135deg, #f0f4ff 0%, #f8faff 100%); text-align: left; font-size: 11px; text-transform: uppercase; color: #718096; padding: 16px 15px; border-bottom: 2px solid #e2e8f0; font-weight: 700; }
+.kategori-table tbody td { padding: 16px 15px; font-size: 13px; color: #2d3748; border-bottom: 1px solid #edf2f7; }
+.kategori-table tbody tr:hover { background-color: #f8f9ff; }
+
+.badge-count { display:inline-block; padding:6px 12px; background:#dbeafe; color:#1e40af; border-radius:6px; font-weight:600; }
+.action-links { display:flex; gap:8px; align-items:center; }
+.btn-edit { background:#1E2261; color:white; padding:6px 12px; border-radius:6px; text-decoration:none; display:inline-flex; gap:6px; align-items:center; }
+.btn-delete { background:#ef4444; color:white; padding:6px 12px; border-radius:6px; border:none; }
+
+@media (max-width: 768px) {
+    .kategori-action-card { flex-direction: column; align-items: stretch; }
+    .back-link { margin-bottom: 12px; }
+}

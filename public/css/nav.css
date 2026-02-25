@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6ff;
+    margin: 0;
+    padding: 0;
+    color: #1f2937;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Navbar --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background: #f4f6ff !important;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 999;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+    font-size: 20px;
+    color: #1E2261;
+}
+
+.logo img {
+    height: 80px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1E2261;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 0;
+    position: relative;
+    display: inline-block;
+    transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #1E2261;
+    border-radius: 5px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    color: #1E2261;
+}
+
+.nav-links a:hover::after, 
+.nav-links a.active::after {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nav-links a:hover {
+    transform: translateY(-2px);
+}
+
+/* --- User Icons & Header --- */
+.user-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.user-icons i {
+    transition: all 0.3s ease;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+/* Efek lingkaran transparan saat kursor mendekat */
+.user-icons i:hover {
+    background-color: #1E2261;
+    color: #ffffff;
+}
+
+/* Animasi Guncang untuk Lonceng Notifikasi */
+.user-icons i.fa-bell:hover {
+    animation: bell-shake 0.5s ease-in-out infinite;
+    color: #ffffff; /* Berubah jadi orange sedikit agar kontras */
+}
+
+@keyframes bell-shake {
+    0% { transform: rotate(0); }
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(-15deg); }
+    75% { transform: rotate(10deg); }
+    100% { transform: rotate(0); }
+}
+
+/* --- 3. Efek Hover Profile --- */
+/* Jika profil kamu menggunakan gambar/ikon bulat */
+.user-icons .fa-user-circle, 
+.user-icons img {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.user-icons .fa-user-circle:hover,
+.user-icons img:hover {
+    transform: scale(1.15); /* Membesar */
+    color: #1E2261;
+    border-color: #1E2261; /* Muncul ring biru di sekeliling foto */
+    box-shadow: 0 0 12px rgba(30, 34, 97, 0.2);
+}
+
+/* --- Tambahan: Efek Aktif saat diklik --- */
+.book-card-vertical:active, 
+.user-icons i:active {
+    transform: scale(0.95); /* Efek membal saat ditekan */
+}
+
+/* --- Tambahan: Status Aktif (Stay Hover) --- */
+
+/* Meniru efek hover .user-icons i saat halaman aktif */
+.user-icons .active-icon i {
+    background-color: #1E2261;
+    color: #ffffff;
+}
+
+/* Khusus untuk lonceng, agar tetap goyang/shake jika kamu mau, atau cukup diam tapi berwarna */
+.user-icons .active-icon i.fa-bell {
+    background-color: #1E2261;
+    color: #ffffff;
+    /* animation: bell-shake 0.5s ease-in-out infinite; */ /* Hapus komentar jika ingin lonceng terus goyang saat di halaman notif */
+}
+
+/* Hilangkan garis bawah/biru default dari tag a */
+.user-icons a {
+    text-decoration: none;
+    color: inherit;
+    outline: none;
+}

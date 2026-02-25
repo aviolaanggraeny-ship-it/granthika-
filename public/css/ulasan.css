@@ -1,0 +1,141 @@
+.ulasan-wrapper {
+            min-height: 85vh;
+            padding: 50px 20px;
+        }
+
+        .ulasan-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(30, 34, 97, 0.07);
+            border: 1px solid #eef2f6;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #94a3b8;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 30px;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        .back-link:hover { color: #1E2261; }
+
+        .ulasan-container h3 {
+            color: #1E2261;
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 25px;
+            text-align: center;
+            letter-spacing: -0.5px;
+        }
+
+        .book-info-card {
+            display: flex;
+            gap: 20px;
+            background: #f8fafc;
+            padding: 12px 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            align-items: center;
+            border: 1px solid #f1f5f9;
+        }
+
+        .book-info-card img {
+            width: 50px;
+            height: 75px;
+            object-fit: cover;
+            border-radius: 6px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        .book-info-card h4 {
+            margin: 0;
+            color: #1E2261;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .book-info-card p {
+            margin: 3px 0 0;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .rating-input {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .rating-input input { display: none; }
+        
+        .rating-input label {
+            font-size: 50px;
+            color: #e2e8f0;
+            cursor: pointer;
+            transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), color 0.2s;
+        }
+
+        .rating-input input:checked ~ label {
+            color: #fbbf24;
+        }
+
+        .rating-input label:hover,
+        .rating-input label:hover ~ label {
+            color: #fbbf24;
+            transform: scale(1.15);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 12px;
+            font-weight: 700;
+            color: #1E2261;
+            font-size: 15px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 20px;
+            border: 2px solid #f1f5f9;
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 14px;
+            transition: all 0.3s;
+            resize: none;
+            background: #fcfdfe;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #1E2261;
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(30, 34, 97, 0.05);
+        }
+
+        .btn-submit-ulasan {
+            width: 100%;
+            background: #1E2261;
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 16px;
+            margin-top: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-submit-ulasan:hover {
+            background: #161a4a;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(30, 34, 97, 0.2);
+        }

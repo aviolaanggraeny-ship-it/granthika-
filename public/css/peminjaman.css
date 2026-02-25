@@ -1,0 +1,215 @@
+.peminjaman-wrapper {
+    padding: 20px 0;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.peminjaman-header {
+    margin-bottom: 30px;
+}
+
+.peminjaman-header h2 {
+    color: #1E2261;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.peminjaman-header p {
+    font-size: 13px;
+    color: #9c9c9c;
+}
+
+/* Grid Card */
+.peminjaman-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pinjam-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: 1px solid #edf2f7;
+}
+
+.pinjam-content {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.book-cover img {
+    width: 100px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.book-details {
+    flex: 1;
+}
+
+/* Status & Deadline */
+.status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.status-tag.waiting {
+    background: #fffbeb;
+    color: #92400e;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-tag.active {
+    background: #eef2ff;
+    color: #1E2261;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.book-title {
+    font-size: 18px;
+    color: #1E2261;
+    margin-bottom: 5px;
+}
+
+.book-author {
+    font-size: 13px;
+    color: #718096;
+    margin-bottom: 15px;
+}
+
+/* Info Tanggal */
+.date-info {
+    display: flex;
+    gap: 40px;
+}
+
+.date-item small {
+    display: block;
+    font-size: 11px;
+    color: #a0aec0;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.date-item p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.text-danger { color: #dc2626 !important; }
+
+/* 1. Jadikan kartu sebagai patokan utama */
+.pinjam-card {
+    position: relative; /* Wajib: supaya tombol tidak melayang ke luar layar */
+    display: flex;
+    flex-direction: column;
+    min-height: 200px; /* Jaga tinggi kartu agar stabil */
+    overflow: visible; 
+}
+
+/* 2. Buat Footer Melayang (Floating) */
+.pinjam-footer {
+    position: absolute;
+    bottom: 25px; /* Jarak melayang dari bawah */
+    right: 25px;  /* Jarak melayang dari kanan */
+    
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+    
+    /* Hilangkan gaya lama */
+    border-top: none !important;
+    padding: 0 !important;
+}
+
+/* 3. Gaya Tombol agar Terlihat Melayang */
+.btn-detail, .btn-return {
+    font-family: 'Poppins', sans-serif !important; /* Pastikan font Poppins */
+    padding: 10px 22px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    
+    /* Efek Bayangan (Shadow) agar terasa mengambang */
+    box-shadow: 0 6px 15px rgba(30, 34, 97, 0.12);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Tombol Detail (Transparan/Light) */
+.btn-detail {
+    background: #ffffff;
+    color: #4a5568;
+    text-decoration: none;
+}
+
+/* Tombol Kembalikan (Solid Blue) */
+.btn-return {
+    background: #1E2261;
+    color: #ffffff;
+}
+
+/* 4. Efek saat Tombol disentuh (Hover) */
+.btn-detail:hover, .btn-return:hover {
+    transform: translateY(-3px); /* Naik sedikit saat dihover */
+    box-shadow: 0 10px 20px rgba(30, 34, 97, 0.2); /* Bayangan menebal */
+}
+
+.btn-return:hover {
+    background: #2a318a;
+}
+
+/* 5. Proteksi agar teks tidak tertabrak tombol yang melayang */
+.book-details {
+    padding-right: 180px; /* Memberi "ruang kosong" di sisi kanan */
+}
+
+.denda-info {
+            background: #FFF5F5;
+            border-left: 3px solid #E53E3E;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 6px;
+            font-size: 13px;
+            color: #C53030;
+        }
+        .denda-amount {
+            font-weight: 700;
+            color: #E53E3E;
+        }
+
+/* Responsive untuk HP */
+@media (max-width: 768px) {
+    .book-details {
+        padding-right: 0;
+    }
+    .pinjam-card {
+        padding-bottom: 80px; /* Tambah ruang di bawah kartu untuk tombol */
+    }
+    .pinjam-footer {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        right: 20px;
+        justify-content: center;
+    }
+    .btn-detail, .btn-return {
+        flex: 1; /* Tombol rata kiri kanan di HP */
+        text-align: center;
+    }
+}

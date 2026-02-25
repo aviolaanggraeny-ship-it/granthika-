@@ -1,0 +1,287 @@
+/* Reset & Font */
+.detail-pinjam-wrapper {
+    padding: 20px 0;
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+button { font-family: 'Poppins', sans-serif !important; }
+
+/* Top Nav */
+.top-nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.btn-back {
+    text-decoration: none;
+    color: #1E2261;
+    font-size: 24px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.btn-back:hover {
+    opacity: 0.7;
+}
+
+.page-title {
+    margin: 0;
+    font-size: 24px;
+    color: #1E2261;
+    font-weight: 700;
+}
+
+/* Grid Layout */
+.detail-main-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+}
+
+/* Side Panel (Kiri) */
+.book-sticky-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+/* Status Tag (Detail Peminjaman) */
+/* Properti Dasar untuk semua status tag */
+.status-tag, .status-tag-main {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Variasi Warna */
+.status-tag.active  { background-color: #E0F2FE; color: #0369A1; } /* Biru */
+.status-tag.waiting { background-color: #FEF9C3; color: #854D0E; } /* Kuning */
+.status-tag.danger  { background-color: #FEE2E2; color: #991B1B; } /* Merah */
+.status-tag.success { background-color: #DCFCE7; color: #166534; } /* Hijau */
+
+/* Khusus Peninjauan (Gunakan nama class ini di Blade) */
+.status-tag-main { 
+    background-color: #FEF3C7; 
+    color: #92400E; 
+}
+
+.book-title-main { color: #1E2261; font-size: 20px; margin-bottom: 5px; }
+.book-author-main { color: #718096; font-size: 14px; }
+
+/* Info Panel (Kanan) */
+.info-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.info-card h3 {
+    color: #1E2261;
+    font-size: 16px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-header {
+    color: #1E2261;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-cetak {
+    background: #1E2261;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: all 0.2s ease-in-out;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.btn-cetak:hover {
+    background: #2a3085; 
+    transform: translateY(-2px); 
+}
+
+/* KODE PEMINJAMAN CARD */
+.kode-peminjaman-card {
+    background: linear-gradient(135deg, #eef2ff 0%, #f5f7ff 100%);
+    border: 2px solid #1E2261;
+}
+
+.kode-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #1E2261;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.kode-display {
+    font-size: 28px;
+    color: #1E2261;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 12px;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+    font-family: 'Courier New', monospace;
+}
+
+.kode-instruction {
+    margin: 0;
+    font-size: 13px;
+    color: #475569;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.status-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-item label,
+.status-item label {
+    font-size: 12px;
+    color: #a0aec0;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.info-item p,
+.status-item p {
+    font-weight: 600;
+    color: #2d3748;
+    margin: 0;
+}
+
+.text-danger { color: #dc2626 !important; }
+.text-warning { color: #d97706 !important; }
+.text-muted { color: #a0aec0 !important; }
+.text-highlight { color: #1E2261; padding: 2px 8px; background: #eef2ff; border-radius: 5px; width: fit-content; }
+
+.info-list .list-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #f7fafc;
+}
+
+.info-list .list-item span { color: #718096; font-size: 14px; }
+
+.warning-light { background: #fffcf0; border-left: 5px solid #fbbf24; }
+.warning-light ul { padding-left: 20px; color: #7b341e; font-size: 13px; line-height: 1.8; }
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+    .detail-main-grid {
+        grid-template-columns: 280px 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .detail-pinjam-wrapper {
+        padding: 15px;
+    }
+
+    .detail-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .book-sticky-card {
+        position: static;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .status-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kode-display {
+        font-size: 20px;
+    }
+
+    .info-card {
+        padding: 20px;
+    }
+
+    .page-title {
+        font-size: 20px;
+    }
+}
+
+.floating-action {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+        }
+        .btn-kembali-floating {
+            background-color: #1E2261;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+        }
+        .btn-kembali-floating:hover {
+            transform: translateY(-5px);
+            background-color: #2a3085;
+        }
